@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Ramadan Times 26",
+    "slug": "ramadan-times-26",
+    "version": "1.0.0",
+    "scheme": "ramadan-times-26",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "tsconfigPaths": true
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "icon": "./assets/icon.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.yeasin.rahman.ramadantimes26"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2dfb3aa6-8ccc-448e-b8b0-4c152d23466d"
+      }
+    }
+  }
+}
